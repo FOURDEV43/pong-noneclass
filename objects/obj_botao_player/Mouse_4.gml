@@ -1,0 +1,1 @@
+global.modo_player1 = !global.modo_player1
