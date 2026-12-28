@@ -7,6 +7,6 @@ if (modo == true)
 {
 	if (instance_exists(obj_bola_portal))
 	{
-	y = lerp(y, obj_bola_portal.y, 0.04)
+	y = lerp(y, obj_bola_portal.y, 0.01)
 	}
 }
