@@ -1,1 +1,1 @@
-room_goto(rm_jogarplayer1)
+room_goto(rm_inicial_1)
